@@ -1,0 +1,15 @@
+# Meme IQ
+
+> Meme IQ is a free browser game that tests how well you know internet memes. Each stage plays a meme's audio clip and the player picks the matching meme from a set of thumbnails. Correct and quick answers earn a higher IQ score, up to 150.
+
+The game is a single-page web app with no account or sign-in. A match plays 10, 30 or the whole meme catalogue, on easy (3 cards per stage), medium (4) or hard (6) difficulty. Players click or tap a thumbnail to answer, and after the match a review lists each meme played, marked correct or missed, with its clip.
+
+## Play
+
+- [Meme IQ](https://meme-iq.web.app/): play the game in the browser
+
+## More games
+
+- [Tension Grid](https://tensiongrid.com/): another game by the same developer
+- [Tension Tunnel](https://tensiontunnel.com): another game by the same developer
+- [Hextrategic](https://hextrategic.com): another game by the same developer
