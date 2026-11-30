@@ -50,7 +50,7 @@ function retryFetch(): void {
   min-height: 100%;
   width: 100%;
   padding: 1.5rem;
-  background: var(--ground) url('@/assets/background.jpg') center / cover no-repeat;
+  background: var(--ground) url('@/assets/background.webp') center / cover no-repeat;
 }
 
 .content {

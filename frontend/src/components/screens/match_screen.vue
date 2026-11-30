@@ -1175,7 +1175,7 @@ watch(
   overflow: hidden;
   background:
     linear-gradient(color-mix(in srgb, var(--ground) 55%, transparent), color-mix(in srgb, var(--ground) 55%, transparent)),
-    var(--ground) url('@/assets/background.jpg') center / cover no-repeat;
+    var(--ground) url('@/assets/background.webp') center / cover no-repeat;
 }
 
 .visually-hidden {
